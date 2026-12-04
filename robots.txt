@@ -15,4 +15,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://omz-lake.vercel.app/sitemap.xml
+Sitemap: https://www.omz.cl/sitemap.xml

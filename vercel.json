@@ -1,5 +1,11 @@
 {
   "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "omz-lake.vercel.app" }],
+      "destination": "https://www.omz.cl/:path*",
+      "permanent": true
+    },
     { "source": "/carta.pdf", "destination": "/carta.html", "permanent": true }
   ]
 }
