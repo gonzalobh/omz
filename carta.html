@@ -132,5 +132,6 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-lang
 var url=new URLSearchParams(location.search).get('lang');var saved=null;try{saved=localStorage.getItem('omz_lang');}catch(e){}
 setLang(url||saved||(((navigator.language||'es').slice(0,2)==='en')?'en':'es'));
 })();</script>
+<script src="assets/aviso-oficial.js" defer></script>
 </body>
 </html>
