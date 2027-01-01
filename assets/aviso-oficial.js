@@ -5,7 +5,7 @@
   +'.avo__sep{opacity:.4}.avo__lead{font-weight:700}'
   +'.avo__more{background:none;border:0;border-bottom:1px solid rgba(46,67,74,.45);color:#2e434a;font:inherit;padding:0;cursor:pointer}'
   +'.avo__in{display:flex;gap:12px;align-items:center}'
-  +'.avo__panel{display:none;background:#f4efe6;padding:8px 16px 11px;border-top:1px solid rgba(46,67,74,.12)}.avo.open .avo__panel{display:block}'
+  +'.avo__panel{display:none;padding:8px 16px 11px;border-top:1px solid rgba(46,67,74,.12)}.avo.open .avo__panel{display:block}'
   +'.avo__rows{display:flex;justify-content:center;gap:28px}'
   +'.avo a.avo__r.avo__m{display:none}.avo a.avo__r{border:0;display:flex;gap:8px;align-items:baseline}.avo__k{font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.7}'
   +'.avo__note{margin-top:8px;opacity:.75;font-size:11.5px;line-height:1.45}.avo__note br{display:none}'
@@ -46,7 +46,7 @@
   var nav=document.querySelector('.nav'),foot=document.querySelector('.foot__bottom'),d=null,f=null,bar;
   if(foot){f=document.createElement('div');f.className='avf';foot.parentNode.insertBefore(f,foot);}
   d=document.createElement('div');d.className='avo'+(nav?'':' avo--flow');d.setAttribute('role','note');document.body.insertBefore(d,document.body.firstChild);
-  function fit(){if(nav)nav.style.top=d?(innerWidth>1180?d:bar).offsetHeight+'px':'';}
+  function fit(){if(nav)nav.style.top=d?bar.offsetHeight+'px':'';}
   function render(){
     var t=TX[L()];
     if(f)f.innerHTML='<div class="avf__h">'+t.lead+'</div><div class="avo__rows">'+rows('',t)+'</div><div class="avo__note">'+t.note+'</div>';
