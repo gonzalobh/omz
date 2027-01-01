@@ -1,19 +1,19 @@
 (function(){
   var KEY='omz_aviso_oficial',DAYS=30;
   try{var t=+localStorage.getItem(KEY);if(t&&Date.now()-t<DAYS*864e5)return;}catch(e){}
-  var css='.avo{position:fixed;inset:0 0 auto 0;z-index:61;background:#2e434a;color:#efe8da;font:500 13px/1.3 Mulish,system-ui,sans-serif;letter-spacing:.02em}'
-  +'.avo__bar{min-height:38px;display:flex;align-items:center;justify-content:center;gap:6px 14px;flex-wrap:wrap;padding:6px 46px 6px 16px;text-align:center}'
+  var css='.avo{position:fixed;inset:0 0 auto 0;z-index:61;background:#2e434a;color:#efe8da;font:500 12px/1.25 Mulish,system-ui,sans-serif;letter-spacing:.02em}'
+  +'.avo__bar{min-height:28px;display:flex;align-items:center;justify-content:center;gap:2px 12px;flex-wrap:wrap;padding:4px 38px 4px 12px;text-align:center}'
   +'.avo a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);white-space:nowrap}.avo a:hover{border-color:#fff}'
   +'.avo__sep{opacity:.4}.avo__lead{opacity:.9}'
-  +'.avo__x{position:absolute;right:8px;top:4px;width:30px;height:30px;border:0;background:none;color:#efe8da;font-size:17px;cursor:pointer;opacity:.75}.avo__x:hover{opacity:1}'
+  +'.avo__x{position:absolute;right:6px;top:0;width:28px;height:28px;border:0;background:none;color:#efe8da;font-size:14px;cursor:pointer;opacity:.75}.avo__x:hover{opacity:1}'
   +'.avo__more{display:none;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.45);color:#fff;font:inherit;padding:0;cursor:pointer}'
-  +'.avo__note{display:none;flex-basis:100%;opacity:.75;font-size:12px}'
-  +'body.has-avo .nav{top:38px}'
-  +'@media(max-width:860px){.avo__list{display:none;flex-basis:100%;flex-direction:column;align-items:center;gap:10px;padding:10px 0 6px}.avo__list .avo__sep{display:none}.avo__more{display:inline}.avo.open .avo__list{display:flex}.avo.open .avo__note{display:block;padding-bottom:4px}}'
+  +'.avo__note{display:none;flex-basis:100%;opacity:.75;font-size:11.5px}'
+  +'body.has-avo .nav{top:28px}'
+  +'@media(max-width:860px){.avo__lg{display:none}.avo__list{display:none;flex-basis:100%;flex-direction:column;align-items:center;gap:9px;padding:8px 0 4px}.avo__list .avo__sep{display:none}.avo__more{display:inline}.avo.open .avo__list{display:flex}.avo.open .avo__note{display:block;padding-bottom:4px}}'
   +'@media(min-width:861px){.avo__list{display:flex;gap:14px;align-items:center}}';
   var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
   var d=document.createElement('div');d.className='avo';d.setAttribute('role','note');
-  d.innerHTML='<div class="avo__bar"><span class="avo__lead">Reserva siempre por nuestros canales oficiales</span>'
+  d.innerHTML='<div class="avo__bar"><span class="avo__lead">Reserva siempre por <span class="avo__lg">nuestros </span>canales oficiales</span>'
   +'<button class="avo__more" type="button" aria-expanded="false">Ver canales</button>'
   +'<span class="avo__list"><span class="avo__sep">·</span>'
   +'<a href="https://www.omz.cl">omz.cl</a><span class="avo__sep">·</span>'
