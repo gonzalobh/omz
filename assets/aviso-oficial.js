@@ -3,9 +3,10 @@
   +'.avo__bar{min-height:34px;display:flex;align-items:center;justify-content:center;gap:2px 12px;flex-wrap:wrap;padding:4px 12px}'
   +'.avo a{color:#2e434a;text-decoration:none;border-bottom:1px solid rgba(46,67,74,.35);white-space:nowrap}.avo a:hover{border-color:#2e434a}'
   +'.avo__sep{opacity:.4}.avo__lead{font-weight:700}'
-  +'.avo__more{background:none;border:0;border-bottom:1px solid rgba(46,67,74,.45);color:#2e434a;font:inherit;padding:0;cursor:pointer}'
+  +'.avo__more{display:inline-grid;justify-items:center;background:none;border:0;color:#2e434a;font:inherit;padding:0;cursor:pointer}'
+  +'.avo__more>span{grid-area:1/1;border-bottom:1px solid rgba(46,67,74,.45)}.avo__more>.off{visibility:hidden}'
   +'.avo__in{display:flex;gap:12px;align-items:center}'
-  +'.avo__panel{display:none;padding:8px 16px 11px;border-top:1px solid rgba(46,67,74,.12)}.avo.open .avo__panel{display:block}'
+  +'.avo__panel{display:none;padding:4px 16px 11px}.avo.open .avo__panel{display:block}'
   +'.avo__rows{display:flex;justify-content:center;gap:28px}'
   +'.avo a.avo__r.avo__m{display:none}.avo a.avo__r{border:0;display:flex;gap:8px;align-items:baseline}.avo__k{font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.7}'
   +'.avo__note{margin-top:8px;opacity:.75;font-size:11.5px;line-height:1.45}.avo__note br{display:none}'
@@ -54,7 +55,7 @@
     var open=d.classList.contains('open');
     d.innerHTML='<div class="avo__bar"><span class="avo__lead"><span class="avo__dot"></span><span class="avo__d">'+t.lead+'</span><span class="avo__m">'+t.leadm+'</span></span>'
     +'<span class="avo__in">'+S+main()+'</span>'
-    +'<button class="avo__more" type="button" aria-expanded="'+open+'">'+(open?t.hide:'<span class="avo__d">'+t.all+'</span><span class="avo__m">'+t.allm+'</span>')+'</button></div>'
+    +'<button class="avo__more" type="button" aria-expanded="'+open+'">'+'<span class="'+(open?'off':'')+'"><span class="avo__d">'+t.all+'</span><span class="avo__m">'+t.allm+'</span></span><span class="'+(open?'':'off')+'">'+t.hide+'</span>'+'</button></div>'
     +'<div class="avo__panel"><div class="avo__rows">'+rows('avo__m',t)+'</div><div class="avo__note">'+t.note+'</div></div>';
     bar=d.querySelector('.avo__bar');
     d.querySelector('.avo__more').onclick=function(){d.classList.toggle('open');render();};
